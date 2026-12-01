@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-30T15:20:49.615Z",
+ "opdateret": "2026-12-01T22:34:26.470Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 189,
+   "starter": 193,
    "sejre": 14,
    "toer": 24,
-   "treer": 25,
+   "treer": 26,
    "procent": 7,
-   "praemier": 632600
+   "praemier": 640600
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 269,
+   "starter": 273,
    "sejre": 18,
    "toer": 30,
-   "treer": 34,
+   "treer": 35,
    "procent": 7,
-   "praemier": 979725
+   "praemier": 987725
   },
   {
    "aar": 2025,
@@ -104,12 +104,12 @@
   "statistik": [
    {
     "aar": 2026,
-    "starter": 44,
-    "sejre": 13,
+    "starter": 45,
+    "sejre": 14,
     "toer": 8,
     "treer": 3,
-    "procent": 30,
-    "praemier": 228760
+    "procent": 31,
+    "praemier": 238760
    },
    {
     "aar": 2025,
@@ -171,9 +171,9 @@
    "foedt": "2023-03-13",
    "far": "Explosive Matter (US)",
    "mor": "A'nana De Bohem (SE)",
-   "starter": 5,
+   "starter": 6,
    "placeringer": "1-3-1",
-   "praemier": 28750,
+   "praemier": 31250,
    "rekord": "17,7m 17,1ak 15,9am"
   },
   {
@@ -249,7 +249,7 @@
    "foedt": "2022-05-14",
    "far": "Hillustrious (US)",
    "mor": "Vika Mosebo",
-   "starter": 27,
+   "starter": 28,
    "placeringer": "5-5-3",
    "praemier": 304250,
    "rekord": "*17,8m 13,3ak 13,5am"
@@ -301,9 +301,9 @@
    "foedt": "2023-04-30",
    "far": "Wishing Stone (US)",
    "mor": "Shesa Vixi",
-   "starter": 13,
+   "starter": 14,
    "placeringer": "0-4-2",
-   "praemier": 43600,
+   "praemier": 45600,
    "rekord": "19,8k 18,2m 16,6ak 14,9am"
   },
   {
@@ -353,10 +353,10 @@
    "foedt": "2023-05-10",
    "far": "Italiano Vero (FR)",
    "mor": "Tiramisu",
-   "starter": 6,
-   "placeringer": "1-0-0",
-   "praemier": 9500,
-   "rekord": "20,4k *16,8am"
+   "starter": 7,
+   "placeringer": "1-0-1",
+   "praemier": 13000,
+   "rekord": "20,4k 19,7m *16,8am"
   },
   {
    "id": 658878,
@@ -399,6 +399,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838465-653785",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 653785,
+   "hest": "Laurentia Mosebo",
+   "placering": "0",
+   "tid": "18,1a",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "838463-656814",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 656814,
+   "hest": "Miami",
+   "placering": "5",
+   "tid": "18,4a",
+   "distance": 2060,
+   "praemie": 2000
+  },
+  {
+   "id": "838462-658831",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 658831,
+   "hest": "Fly With Me (SE)",
+   "placering": "4",
+   "tid": "18,7a",
+   "distance": 2060,
+   "praemie": 2500
+  },
+  {
+   "id": "838453-657409",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 657409,
+   "hest": "Moulin Rouge Cash",
+   "placering": "3",
+   "tid": "19,7",
+   "distance": 2020,
+   "praemie": 3500
+  },
   {
    "id": "838447-657028",
    "dato": "2026-11-27",
@@ -3774,36 +3822,28 @@
  ],
  "kommende": [
   {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 657409,
-   "hest": "Moulin Rouge Cash",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-11-30",
-   "bane": "Sk",
+   "dato": "2026-12-07",
+   "bane": "Ål",
    "loeb": 2,
-   "hestId": 658831,
-   "hest": "Fly With Me (SE)",
+   "hestId": 655738,
+   "hest": "Maddie S",
    "kusk": "Knud Mønster"
   },
   {
-   "dato": "2026-11-30",
-   "bane": "Sk",
+   "dato": "2026-12-07",
+   "bane": "Ål",
    "loeb": 4,
-   "hestId": 656814,
-   "hest": "Miami",
+   "hestId": 654259,
+   "hest": "Licorice Cash",
    "kusk": "Knud Mønster"
   },
   {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 6,
-   "hestId": 653785,
-   "hest": "Laurentia Mosebo",
-   "kusk": "Knud Mønster"
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 9,
+   "hestId": 644219,
+   "hest": "Ginai",
+   "kusk": "Michelle Mønster"
   }
  ]
 }
