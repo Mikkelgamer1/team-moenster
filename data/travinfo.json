@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-05T13:16:23.291Z",
+ "opdateret": "2026-12-06T13:23:48.554Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -104,11 +104,11 @@
   "statistik": [
    {
     "aar": 2026,
-    "starter": 45,
+    "starter": 46,
     "sejre": 14,
     "toer": 8,
     "treer": 3,
-    "procent": 31,
+    "procent": 30,
     "praemier": 238760
    },
    {
