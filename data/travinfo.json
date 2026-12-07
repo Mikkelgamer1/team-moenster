@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T13:23:48.554Z",
+ "opdateret": "2026-12-07T15:10:54.996Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -3844,6 +3844,38 @@
    "hestId": 644219,
    "hest": "Ginai",
    "kusk": "Michelle Mønster"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 652936,
+   "hest": "Ludvig S",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 657409,
+   "hest": "Moulin Rouge Cash",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 651682,
+   "hest": "Komsålangborg",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 91,
+   "hestId": 638540,
+   "hest": "Diesel",
+   "kusk": "Knud Mønster"
   }
  ]
 }
