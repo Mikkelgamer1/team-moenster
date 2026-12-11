@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-10T19:37:20.173Z",
+ "opdateret": "2026-12-11T20:48:43.062Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 196,
-   "sejre": 14,
+   "starter": 199,
+   "sejre": 15,
    "toer": 25,
    "treer": 26,
-   "procent": 7,
-   "praemier": 645600
+   "procent": 8,
+   "praemier": 655600
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 275,
-   "sejre": 18,
+   "starter": 278,
+   "sejre": 19,
    "toer": 30,
    "treer": 35,
    "procent": 7,
-   "praemier": 987725
+   "praemier": 997725
   },
   {
    "aar": 2025,
@@ -236,9 +236,9 @@
    "foedt": "2021-05-28",
    "far": "Hillustrious (US)",
    "mor": "Allquiteeasy K G",
-   "starter": 40,
-   "placeringer": "6-9-5",
-   "praemier": 243500,
+   "starter": 41,
+   "placeringer": "7-9-5",
+   "praemier": 253500,
    "rekord": "19,2m *12,4ak 13,7am"
   },
   {
@@ -275,7 +275,7 @@
    "foedt": "2022-02-20",
    "far": "Juvel Trøjborg",
    "mor": "Ebony Blåbjerg",
-   "starter": 23,
+   "starter": 24,
    "placeringer": "2-2-1",
    "praemier": 34500,
    "rekord": "*20,2m 15,6ak *16,0am"
@@ -353,7 +353,7 @@
    "foedt": "2023-05-10",
    "far": "Italiano Vero (FR)",
    "mor": "Tiramisu",
-   "starter": 7,
+   "starter": 8,
    "placeringer": "1-0-1",
    "praemier": 13000,
    "rekord": "20,4k 19,7m *16,8am"
@@ -399,6 +399,42 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838625-651682",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 651682,
+   "hest": "Komsålangborg",
+   "placering": "1",
+   "tid": "14,6a",
+   "distance": 2060,
+   "praemie": 10000
+  },
+  {
+   "id": "838627-657409",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 657409,
+   "hest": "Moulin Rouge Cash",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "838628-652936",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 652936,
+   "hest": "Ludvig S",
+   "placering": "0",
+   "tid": "17,2ag",
+   "distance": 2060,
+   "praemie": 0
+  },
   {
    "id": "838565-644219",
    "dato": "2026-12-07",
@@ -3856,38 +3892,5 @@
    "praemie": 1000
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 652936,
-   "hest": "Ludvig S",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 3,
-   "hestId": 657409,
-   "hest": "Moulin Rouge Cash",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 651682,
-   "hest": "Komsålangborg",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 91,
-   "hestId": 638540,
-   "hest": "Diesel",
-   "kusk": "Knud Mønster"
-  }
- ]
+ "kommende": []
 }
