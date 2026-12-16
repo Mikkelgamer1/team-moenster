@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-16T00:19:06.316Z",
+ "opdateret": "2026-12-16T15:21:24.412Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -1048,18 +1048,6 @@
    "praemie": 0
   },
   {
-   "id": "837401-656814",
-   "dato": "2026-09-23",
-   "bane": "Ch",
-   "loeb": 7,
-   "hestId": 656814,
-   "hest": "Miami",
-   "placering": "4",
-   "tid": "14,9a",
-   "distance": 2000,
-   "praemie": 3000
-  },
-  {
    "id": "837401-657028",
    "dato": "2026-09-23",
    "bane": "Ch",
@@ -1070,6 +1058,18 @@
    "tid": "opga",
    "distance": 2000,
    "praemie": 0
+  },
+  {
+   "id": "837401-656814",
+   "dato": "2026-09-23",
+   "bane": "Ch",
+   "loeb": 7,
+   "hestId": 656814,
+   "hest": "Miami",
+   "placering": "4",
+   "tid": "14,9a",
+   "distance": 2000,
+   "praemie": 3000
   },
   {
    "id": "837400-655738",
@@ -3220,18 +3220,6 @@
    "praemie": 3000
   },
   {
-   "id": "831731-655738",
-   "dato": "2025-10-22",
-   "bane": "Ch",
-   "loeb": 3,
-   "hestId": 655738,
-   "hest": "Maddie S",
-   "placering": "0",
-   "tid": "20,2a",
-   "distance": 2000,
-   "praemie": 0
-  },
-  {
    "id": "831731-657122",
    "dato": "2025-10-22",
    "bane": "Ch",
@@ -3242,6 +3230,18 @@
    "tid": "17,2a",
    "distance": 2000,
    "praemie": 3000
+  },
+  {
+   "id": "831731-655738",
+   "dato": "2025-10-22",
+   "bane": "Ch",
+   "loeb": 3,
+   "hestId": 655738,
+   "hest": "Maddie S",
+   "placering": "0",
+   "tid": "20,2a",
+   "distance": 2000,
+   "praemie": 0
   },
   {
    "id": "831705-644219",
