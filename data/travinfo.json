@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-14T20:46:34.412Z",
+ "opdateret": "2026-12-16T00:19:06.316Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -3892,5 +3892,22 @@
    "praemie": 1000
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 638540,
+   "hest": "Diesel",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 653785,
+   "hest": "Laurentia Mosebo",
+   "kusk": "Knud Mønster"
+  }
+ ]
 }
