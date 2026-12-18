@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-17T10:56:07.929Z",
+ "opdateret": "2026-12-18T10:30:24.653Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -3907,6 +3907,46 @@
    "loeb": 6,
    "hestId": 653785,
    "hest": "Laurentia Mosebo",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656478,
+   "hest": "Montmartre Cash",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 656814,
+   "hest": "Miami",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 655738,
+   "hest": "Maddie S",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 651682,
+   "hest": "Komsålangborg",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 657409,
+   "hest": "Moulin Rouge Cash",
    "kusk": "Knud Mønster"
   }
  ]
