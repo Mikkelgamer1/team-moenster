@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-19T09:59:53.908Z",
+ "opdateret": "2026-12-20T10:05:41.199Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -9,11 +9,11 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 199,
+   "starter": 201,
    "sejre": 15,
    "toer": 25,
    "treer": 26,
-   "procent": 8,
+   "procent": 7,
    "praemier": 655600
   },
   {
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 278,
+   "starter": 281,
    "sejre": 19,
    "toer": 30,
    "treer": 35,
    "procent": 7,
-   "praemier": 997725
+   "praemier": 999975
   },
   {
    "aar": 2025,
@@ -158,7 +158,7 @@
    "foedt": "2015-06-17",
    "far": "Abracadabrant (IT)",
    "mor": "Nice Vixi",
-   "starter": 53,
+   "starter": 54,
    "placeringer": "10-8-8",
    "praemier": 227857,
    "rekord": "14,8m 11,7ak 14,1am 16,6al"
@@ -249,7 +249,7 @@
    "foedt": "2022-05-14",
    "far": "Hillustrious (US)",
    "mor": "Vika Mosebo",
-   "starter": 28,
+   "starter": 29,
    "placeringer": "5-5-3",
    "praemier": 304250,
    "rekord": "*17,8m 13,3ak 13,5am"
@@ -399,6 +399,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838713-653785",
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 653785,
+   "hest": "Laurentia Mosebo",
+   "placering": "0",
+   "tid": "16,4a",
+   "distance": 1800,
+   "praemie": 0
+  },
+  {
+   "id": "838712-638540",
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 3,
+   "hestId": 638540,
+   "hest": "Diesel",
+   "placering": "0",
+   "tid": "styag",
+   "distance": 1800,
+   "praemie": 0
+  },
   {
    "id": "838625-651682",
    "dato": "2026-12-11",
@@ -3893,22 +3917,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-19",
-   "bane": "År",
-   "loeb": 3,
-   "hestId": 638540,
-   "hest": "Diesel",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-12-19",
-   "bane": "År",
-   "loeb": 6,
-   "hestId": 653785,
-   "hest": "Laurentia Mosebo",
-   "kusk": "Knud Mønster"
-  },
   {
    "dato": "2026-12-24",
    "bane": "Sk",
