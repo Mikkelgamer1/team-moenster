@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T11:44:52.965Z",
+ "opdateret": "2026-12-22T11:30:09.034Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -3955,6 +3955,38 @@
    "loeb": 7,
    "hestId": 657409,
    "hest": "Moulin Rouge Cash",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 654259,
+   "hest": "Licorice Cash",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 10,
+   "hestId": 644416,
+   "hest": "Go On Gardenia",
+   "kusk": "Knud Mønster"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 1,
+   "hestId": 644219,
+   "hest": "Ginai",
+   "kusk": "Michelle Mønster"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 6,
+   "hestId": 653785,
+   "hest": "Laurentia Mosebo",
    "kusk": "Knud Mønster"
   }
  ]
