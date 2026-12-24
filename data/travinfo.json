@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-23T11:26:07.502Z",
+ "opdateret": "2026-12-24T11:26:20.250Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 201,
+   "starter": 204,
    "sejre": 15,
    "toer": 25,
    "treer": 26,
    "procent": 7,
-   "praemier": 655600
+   "praemier": 658100
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 281,
+   "starter": 284,
    "sejre": 19,
    "toer": 30,
    "treer": 35,
    "procent": 7,
-   "praemier": 999975
+   "praemier": 1002475
   },
   {
    "aar": 2025,
@@ -288,9 +288,9 @@
    "foedt": "2023-03-13",
    "far": "Wishing Stone (US)",
    "mor": "Ebony Blåbjerg",
-   "starter": 18,
+   "starter": 19,
    "placeringer": "0-2-5",
-   "praemier": 55000,
+   "praemier": 56500,
    "rekord": "18,5k 20,3m 16,9ak 15,1am"
   },
   {
@@ -301,7 +301,7 @@
    "foedt": "2023-04-30",
    "far": "Wishing Stone (US)",
    "mor": "Shesa Vixi",
-   "starter": 14,
+   "starter": 15,
    "placeringer": "0-4-2",
    "praemier": 45600,
    "rekord": "19,8k 18,2m 16,6ak 14,9am"
@@ -327,9 +327,9 @@
    "foedt": "2023-02-26",
    "far": "Italiano Vero (FR)",
    "mor": "Biche Du Donjon (FR)",
-   "starter": 3,
+   "starter": 4,
    "placeringer": "0-0-0",
-   "praemier": 5000,
+   "praemier": 6000,
    "rekord": "19,3m 18,7am"
   },
   {
@@ -399,6 +399,42 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838757-655738",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 655738,
+   "hest": "Maddie S",
+   "placering": "5",
+   "tid": "17,3a",
+   "distance": 2060,
+   "praemie": 1500
+  },
+  {
+   "id": "838756-656814",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 2,
+   "hestId": 656814,
+   "hest": "Miami",
+   "placering": "0",
+   "tid": "opgag",
+   "distance": 2060,
+   "praemie": 0
+  },
+  {
+   "id": "838754-656478",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 656478,
+   "hest": "Montmartre Cash",
+   "placering": "7",
+   "tid": "21,0g",
+   "distance": 2000,
+   "praemie": 1000
+  },
   {
    "id": "838713-653785",
    "dato": "2026-12-19",
@@ -1072,18 +1108,6 @@
    "praemie": 0
   },
   {
-   "id": "837401-657028",
-   "dato": "2026-09-23",
-   "bane": "Ch",
-   "loeb": 7,
-   "hestId": 657028,
-   "hest": "Miss Universe",
-   "placering": "0",
-   "tid": "opga",
-   "distance": 2000,
-   "praemie": 0
-  },
-  {
    "id": "837401-656814",
    "dato": "2026-09-23",
    "bane": "Ch",
@@ -1094,6 +1118,18 @@
    "tid": "14,9a",
    "distance": 2000,
    "praemie": 3000
+  },
+  {
+   "id": "837401-657028",
+   "dato": "2026-09-23",
+   "bane": "Ch",
+   "loeb": 7,
+   "hestId": 657028,
+   "hest": "Miss Universe",
+   "placering": "0",
+   "tid": "opga",
+   "distance": 2000,
+   "praemie": 0
   },
   {
    "id": "837400-655738",
@@ -3244,18 +3280,6 @@
    "praemie": 3000
   },
   {
-   "id": "831731-657122",
-   "dato": "2025-10-22",
-   "bane": "Ch",
-   "loeb": 3,
-   "hestId": 657122,
-   "hest": "Maserati Flamingo",
-   "placering": "4",
-   "tid": "17,2a",
-   "distance": 2000,
-   "praemie": 3000
-  },
-  {
    "id": "831731-655738",
    "dato": "2025-10-22",
    "bane": "Ch",
@@ -3266,6 +3290,18 @@
    "tid": "20,2a",
    "distance": 2000,
    "praemie": 0
+  },
+  {
+   "id": "831731-657122",
+   "dato": "2025-10-22",
+   "bane": "Ch",
+   "loeb": 3,
+   "hestId": 657122,
+   "hest": "Maserati Flamingo",
+   "placering": "4",
+   "tid": "17,2a",
+   "distance": 2000,
+   "praemie": 3000
   },
   {
    "id": "831705-644219",
@@ -3917,30 +3953,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 1,
-   "hestId": 656478,
-   "hest": "Montmartre Cash",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 2,
-   "hestId": 656814,
-   "hest": "Miami",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 4,
-   "hestId": 655738,
-   "hest": "Maddie S",
-   "kusk": "Knud Mønster"
-  },
   {
    "dato": "2026-12-24",
    "bane": "Sk",
