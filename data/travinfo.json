@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T11:26:20.250Z",
+ "opdateret": "2026-12-25T11:29:21.816Z",
  "traener": {
   "foedt": 1967,
   "hjemmebane": "Skive Trav",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 204,
+   "starter": 206,
    "sejre": 15,
    "toer": 25,
-   "treer": 26,
+   "treer": 27,
    "procent": 7,
-   "praemier": 658100
+   "praemier": 661850
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 284,
+   "starter": 286,
    "sejre": 19,
    "toer": 30,
-   "treer": 35,
+   "treer": 36,
    "procent": 7,
-   "praemier": 1002475
+   "praemier": 1006225
   },
   {
    "aar": 2025,
@@ -236,7 +236,7 @@
    "foedt": "2021-05-28",
    "far": "Hillustrious (US)",
    "mor": "Allquiteeasy K G",
-   "starter": 41,
+   "starter": 42,
    "placeringer": "7-9-5",
    "praemier": 253500,
    "rekord": "19,2m *12,4ak 13,7am"
@@ -353,9 +353,9 @@
    "foedt": "2023-05-10",
    "far": "Italiano Vero (FR)",
    "mor": "Tiramisu",
-   "starter": 8,
-   "placeringer": "1-0-1",
-   "praemier": 13000,
+   "starter": 9,
+   "placeringer": "1-0-2",
+   "praemier": 16750,
    "rekord": "20,4k 19,7m *16,8am"
   },
   {
@@ -399,6 +399,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838755-657409",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 7,
+   "hestId": 657409,
+   "hest": "Moulin Rouge Cash",
+   "placering": "3",
+   "tid": "18,0a",
+   "distance": 2060,
+   "praemie": 3750
+  },
+  {
+   "id": "838759-651682",
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 651682,
+   "hest": "Komsålangborg",
+   "placering": "0",
+   "tid": "16,7a",
+   "distance": 2060,
+   "praemie": 0
+  },
   {
    "id": "838757-655738",
    "dato": "2026-12-24",
@@ -3953,22 +3977,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 6,
-   "hestId": 651682,
-   "hest": "Komsålangborg",
-   "kusk": "Knud Mønster"
-  },
-  {
-   "dato": "2026-12-24",
-   "bane": "Sk",
-   "loeb": 7,
-   "hestId": 657409,
-   "hest": "Moulin Rouge Cash",
-   "kusk": "Knud Mønster"
-  },
   {
    "dato": "2026-12-29",
    "bane": "Ål",
